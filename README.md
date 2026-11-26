@@ -22,3 +22,5 @@ Should work with most languages, as I have a lot of standard syllables, Japanese
 PSA - if your distributor wants like something, show them this - hey! don't take that track down!!! they can use it for whatever -yes even a monetized work!!! users are granted full permission to use the voicebank wherever and to make tracks that make money with it.
 
 - holdmyapplejuice
+
+if you need to contact me - hmajcontact@gmail.com is fine.

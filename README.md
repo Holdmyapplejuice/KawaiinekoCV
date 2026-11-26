@@ -19,4 +19,6 @@ I also have custom noises like 'breath-in' and 'breath-out' and 'l' syllables, a
 
 Should work with most languages, as I have a lot of standard syllables, Japanese, I have all the standard syllables, you'd have to use romaji though, but you can definitely use the Japanese to romaji in openutau or make a new oto.ini including the Kana. Kurdish? hell yeah, Toki Pona, I mean, if you can really, go wild lmaooo. should be more IPA adherent while accounting for most keyboards.
 
+PSA - if your distributor wants like something, show them this - hey! don't take that track down!!! they can use it for whatever -yes even a monetized work!!! users are granted full permission to use the voicebank wherever and to make tracks that make money with it.
+
 - holdmyapplejuice
